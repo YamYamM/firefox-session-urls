@@ -7,8 +7,31 @@ name = "firefox-session-urls"
 version = "0.1.0"
 description = "Extract the current URL of each tab from a Firefox .jsonlz4 session backup."
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.9"
+authors = [{ name = "Eray" }]
+keywords = ["firefox", "session", "jsonlz4", "mozlz4", "lz4", "tabs", "urls", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/YamYamM/firefox-session-urls"
+Repository = "https://github.com/YamYamM/firefox-session-urls"
+Issues = "https://github.com/YamYamM/firefox-session-urls/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5", "mypy>=1.10"]
