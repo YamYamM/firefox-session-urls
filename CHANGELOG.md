@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Automatic Firefox profile discovery with `--auto` and `--profile`.
 - Pipeline-friendly `-o -` (stdout only) and `-q` / `--quiet` modes.
 - Public Python API helpers: `TabInfo`, `extract_tabs`, `format_tabs`, and `find_session_file`.
-- GitHub Actions CI workflow covering Python 3.9–3.13.
+- GitHub Actions CI workflow covering Python 3.10–3.13.
 
 ### Changed
 - Optimized non-overlapping LZ4 match copying in `decompress_mozlz4` using slice extension.

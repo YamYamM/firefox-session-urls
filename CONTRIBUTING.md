@@ -12,7 +12,7 @@ make venv
 
 ## Guidelines
 
-- Keep runtime dependencies at **zero** (Python standard library only, Python 3.9+).
+- Keep runtime dependencies at **zero** (Python standard library only, Python 3.10+).
 - Maintain strict type annotations (`mypy` runs with `strict = true`).
 - Add or update tests in `tests/` for any new behavior or bug fix.
 - Run the full check suite before opening a pull request:

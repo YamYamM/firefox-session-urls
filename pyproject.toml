@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Extract the current URL of each tab from a Firefox .jsonlz4 session backup."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Eray" }]
 keywords = ["firefox", "session", "jsonlz4", "mozlz4", "lz4", "tabs", "urls", "cli"]
 classifiers = [
@@ -18,7 +18,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
